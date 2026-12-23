@@ -1,0 +1,6 @@
+[project]
+name = "puppy-photos"
+version = "1.1.0"
+description = "小狗相册：本地照片索引、时间线、相册、去重、搜索标签（无广告）"
+requires-python = ">=3.9"
+dependencies = []
